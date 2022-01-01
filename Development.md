@@ -7,4 +7,5 @@ Use the Firebase CLI to locally host the site and test your branch. When ready, 
 - Run `firebase projects:list` to ensure the CLI is setup correctly.  
   
 ## Host Website Locally
-Within the directory of the project, run `firebase emulators:start` to host the site on localhost:5000
+Within the directory of the project, run `firebase emulators:start` to host the site on localhost:5000  
+- Disable caching at the top of the network tab in the chrome developer tools window (F12)
