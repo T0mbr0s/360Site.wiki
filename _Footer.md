@@ -1,1 +1,1 @@
-360Site Documentation
+[Home](https://github.com/T0mbr0s/360Site/wiki)
